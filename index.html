@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tenuta Ciampi</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+
+:root{
+    --verde:#043c37;
+    --oro:#d4b46a;
+    --chiaro:#f8f6f1;
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Montserrat', sans-serif;
+    background:var(--chiaro);
+    color:#333;
+}
+
+header{
+    background:rgba(0,0,0,0.45);
+    position:fixed;
+    width:100%;
+    top:0;
+    z-index:1000;
+}
+
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 8%;
+}
+
+.logo{
+    color:white;
+    font-family:'Cinzel', serif;
+    font-size:28px;
+}
+
+nav ul{
+    display:flex;
+    gap:30px;
+    list-style:none;
+}
+
+nav a{
+    text-decoration:none;
+    color:white;
+    font-weight:500;
+}
+
+.hero{
+    height:100vh;
+    background:
+    linear-gradient(rgba(0,0,0,.45),rgba(0,0,0,.45)),
+    url('piscina.jpg');
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+}
+
+.hero-content h1{
+    color:white;
+    font-family:'Cinzel', serif;
+    font-size:70px;
+    margin-bottom:20px;
+}
+
+.hero-content p{
+    color:white;
+    font-size:22px;
+    margin-bottom:35px;
+}
+
+.btn{
+    background:var(--oro);
+    color:var(--verde);
+    padding:15px 35px;
+    text-decoration:none;
+    border-radius:30px;
+    font-weight:bold;
+}
+
+section{
+    padding:100px 10%;
+}
+
+.titolo{
+    text-align:center;
+    font-family:'Cinzel', serif;
+    color:var(--verde);
+    font-size:42px;
+    margin-bottom:50px;
+}
+
+.servizi{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:30px;
+}
+
+.card{
+    background:white;
+    padding:35px;
+    border-radius:15px;
+    box-shadow:0 5px 20px rgba(0,0,0,0.08);
+}
+
+.card h3{
+    color:var(--verde);
+    margin-bottom:15px;
+}
+
+.eventi{
+    background:var(--verde);
+    color:white;
+    text-align:center;
+}
+
+.eventi h2{
+    color:var(--oro);
+    margin-bottom:20px;
+}
+
+.gallery{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    gap:20px;
+}
+
+.gallery img{
+    width:100%;
+    height:250px;
+    object-fit:cover;
+    border-radius:15px;
+}
+
+footer{
+    background:#021f1d;
+    color:white;
+    text-align:center;
+    padding:40px;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<nav>
+
+<div class="logo">TENUTA CIAMPI</div>
+
+<ul>
+<li><a href="#chi-siamo">Chi Siamo</a></li>
+<li><a href="#piscina">Piscina</a></li>
+<li><a href="#menu">Menù</a></li>
+<li><a href="#eventi">Eventi</a></li>
+<li><a href="#contatti">Contatti</a></li>
+</ul>
+
+</nav>
+</header>
+
+<section class="hero">
+
+<div class="hero-content">
+<h1>Tenuta Ciampi</h1>
+
+<p>
+Relax, natura ed esclusività in una location unica.
+</p>
+
+<a href="#contatti" class="btn">
+Prenota Ora
+</a>
+
+</div>
+
+</section>
+
+<section id="chi-siamo">
+
+<h2 class="titolo">Chi Siamo</h2>
+
+<p style="text-align:center;max-width:900px;margin:auto;">
+Tenuta Ciampi è una location esclusiva immersa nel verde,
+pensata per chi desidera vivere momenti di relax e convivialità.
+Piscina, colazioni, aperitivi, cocktail ed eventi privati
+si fondono in un'esperienza elegante e autentica.
+</p>
+
+</section>
+
+<section id="piscina">
+
+<h2 class="titolo">I Nostri Servizi</h2>
+
+<div class="servizi">
+
+<div class="card">
+<h3>Piscina</h3>
+<p>Ingresso giornaliero con lettini, ombrelloni e area relax.</p>
+</div>
+
+<div class="card">
+<h3>Colazioni</h3>
+<p>Dolce e salato per iniziare la giornata immersi nella natura.</p>
+</div>
+
+<div class="card">
+<h3>Aperitivi</h3>
+<p>Taglieri selezionati e drink da gustare al tramonto.</p>
+</div>
+
+<div class="card">
+<h3>Cocktail Bar</h3>
+<p>Cocktail premium e selezioni esclusive.</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="menu">
+
+<h2 class="titolo">Menù</h2>
+
+<div class="servizi">
+
+<div class="card">
+<h3>Colazioni</h3>
+<p>Cornetti • Caffetteria • Yogurt • Frutta</p>
+</div>
+
+<div class="card">
+<h3>Aperitivi</h3>
+<p>Taglieri • Finger Food • Specialità locali</p>
+</div>
+
+<div class="card">
+<h3>Cocktail</h3>
+<p>Mojito • Spritz • Negroni • Signature Drink</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="eventi" class="eventi">
+
+<h2>Eventi Privati</h2>
+
+<p>
+Prenota l'intera tenuta in esclusiva per compleanni,
+matrimoni, lauree, eventi aziendali e feste private.
+</p>
+
+</section>
+
+<section>
+
+<h2 class="titolo">Gallery</h2>
+
+<div class="gallery">
+
+<img src="gallery1.jpg">
+<img src="gallery2.jpg">
+<img src="gallery3.jpg">
+
+</div>
+
+</section>
+
+<section id="contatti">
+
+<h2 class="titolo">Contatti</h2>
+
+<p style="text-align:center;">
+📍 Inserisci indirizzo<br><br>
+📞 Inserisci telefono<br><br>
+✉️ Inserisci email
+</p>
+
+</section>
+
+<footer>
+
+© 2025 Tenuta Ciampi - Tutti i diritti riservati
+
+</footer>
+
+</body>
+</html>
